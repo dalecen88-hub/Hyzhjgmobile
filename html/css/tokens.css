@@ -1,0 +1,19 @@
+/* 全站共享的颜色、材质、尺度与交互动效。 */
+:root {
+  color-scheme: light;
+  --hy-blue: #1771f5;
+  --hy-ink: #20252d;
+  --hy-body: #485363;
+  --hy-muted: #62738d;
+  --hy-bg: #f3f5f9;
+  --hy-surface: #fff;
+  --hy-soft: #edf2fa;
+  --hy-line: #e0e6ef;
+  --hy-radius: 18px;
+  --hy-control: 11px;
+  --hy-shadow: 0 3px 12px rgba(25, 45, 79, .06), 0 1px 3px rgba(25, 45, 79, .035);
+  --hy-ease: cubic-bezier(.2,.75,.25,1);
+  --hy-feature: var(--hy-blue);
+  --hy-green: #087c70;
+  --hy-orange: #a55216;
+}

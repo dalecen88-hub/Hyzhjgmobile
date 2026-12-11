@@ -1,0 +1,157 @@
+[
+  {
+    "path": "/mobile/login",
+    "title": "登录",
+    "group": "基础页面"
+  },
+  {
+    "path": "/mobile/home",
+    "title": "综合监管首页",
+    "group": "基础页面"
+  },
+  {
+    "path": "/mobile/analysis",
+    "title": "综合分析",
+    "group": "基础页面"
+  },
+  {
+    "path": "/mobile/map",
+    "title": "资源地图",
+    "group": "基础页面"
+  },
+  {
+    "path": "/mobile/video",
+    "title": "视频监控",
+    "group": "基础页面"
+  },
+  {
+    "path": "/mobile/publish",
+    "title": "信息发布",
+    "group": "基础页面"
+  },
+  {
+    "path": "/mobile/flow",
+    "title": "客流监测",
+    "group": "基础页面"
+  },
+  {
+    "path": "/mobile/tickets",
+    "title": "票务分析",
+    "group": "基础页面"
+  },
+  {
+    "path": "/mobile/complaints",
+    "title": "投诉监管",
+    "group": "基础页面"
+  },
+  {
+    "path": "/mobile/sentiment",
+    "title": "舆情监测",
+    "group": "基础页面"
+  },
+  {
+    "path": "/mobile/collect",
+    "title": "移动数据采集",
+    "group": "基础页面"
+  },
+  {
+    "path": "/mobile/profile",
+    "title": "个人中心",
+    "group": "基础页面"
+  },
+  {
+    "path": "/mobile/reports",
+    "title": "数据报告中心",
+    "group": "基础页面"
+  },
+  {
+    "path": "/mobile/reports/50",
+    "title": "全域旅游运营情况报告",
+    "group": "全域旅游运营情况报告"
+  },
+  {
+    "path": "/mobile/reports/51",
+    "title": "景区投诉分析",
+    "group": "景区运行分析"
+  },
+  {
+    "path": "/mobile/reports/52",
+    "title": "景区网评分析",
+    "group": "景区运行分析"
+  },
+  {
+    "path": "/mobile/reports/53",
+    "title": "酒店投诉分析",
+    "group": "酒店运行分析"
+  },
+  {
+    "path": "/mobile/reports/54",
+    "title": "酒店网评分析",
+    "group": "酒店运行分析"
+  },
+  {
+    "path": "/mobile/reports/55",
+    "title": "游客画像分析",
+    "group": "游客画像分析"
+  },
+  {
+    "path": "/mobile/reports/56",
+    "title": "客源地分析",
+    "group": "客源地分析"
+  },
+  {
+    "path": "/mobile/reports/57",
+    "title": "网评分析",
+    "group": "网评分析"
+  },
+  {
+    "path": "/mobile/reports/58",
+    "title": "客流总览分析",
+    "group": "交通客情分析"
+  },
+  {
+    "path": "/mobile/reports/59",
+    "title": "航空总览分析",
+    "group": "交通客情分析"
+  },
+  {
+    "path": "/mobile/reports/60",
+    "title": "火车总览分析",
+    "group": "交通客情分析"
+  },
+  {
+    "path": "/mobile/reports/61",
+    "title": "国内游客分析",
+    "group": "游客分析"
+  },
+  {
+    "path": "/mobile/reports/62",
+    "title": "省内游客分析",
+    "group": "游客分析"
+  },
+  {
+    "path": "/mobile/reports/63",
+    "title": "入境游客分析",
+    "group": "游客分析"
+  },
+  {
+    "path": "/mobile/reports/64",
+    "title": "投诉分析",
+    "group": "投诉分析"
+  },
+  {
+    "path": "/mobile/reports/65",
+    "title": "消费分析",
+    "group": "消费分析"
+  },
+  {
+    "path": "/mobile/reports/66",
+    "title": "住宿分析",
+    "group": "住宿分析"
+  },
+  {
+    "path": "/mobile/reports/67",
+    "title": "车辆分析",
+    "group": "车辆分析"
+  }
+]

@@ -1,0 +1,83 @@
+  // 表单和报表共用底部选择面板，取消时不提交草稿。
+  function PickerTrigger({ title, display, expanded, onClick }) {
+    return el('button', {
+      type: 'button', className: 'hy-picker-trigger', onClick,
+      'aria-label': title + '：' + display, 'aria-haspopup': 'dialog', 'aria-expanded': expanded
+    }, el('span', { className: 'hy-picker-value' }, display), icon(JM, 16, { 'aria-hidden': true }));
+  }
+
+  function PickerActions({ onCancel, onConfirm, disabled }) {
+    return el('div', { className: 'hy-picker-actions' },
+      el('button', { type: 'button', className: 'mobile-secondary-button', onClick: onCancel }, '取消'),
+      el('button', { type: 'button', className: 'mobile-primary-button', onClick: onConfirm, disabled }, '确定'));
+  }
+
+  window.HYMobileSelect = function MobileSelect({ title, value, onValueChange, children }) {
+    const [draft, setDraft] = useState(null);
+    const options = M.Children.toArray(children).map(({ props }) => ({
+      value: String(props.value ?? props.children), label: props.children, disabled: props.disabled
+    }));
+    const selected = options.find(option => option.value === value);
+    const expanded = draft !== null;
+    const cancel = () => setDraft(null);
+    const confirm = () => {
+      if (draft !== value) onValueChange(draft);
+      cancel();
+    };
+
+    return el(M.Fragment, null,
+      el(PickerTrigger, { title, display: selected?.label ?? '请选择', expanded, onClick: () => setDraft(selected?.value ?? '') }),
+      expanded && el(Dl, { title, className: 'hy-picker-sheet', onClose: cancel },
+        el('div', { className: 'hy-picker-options', role: 'group', 'aria-label': title + '选项' }, options.map(option =>
+          el('button', {
+            type: 'button', key: option.value, className: 'hy-picker-option', disabled: option.disabled,
+            'aria-pressed': option.value === draft, onClick: () => setDraft(option.value)
+          }, el('span', null, option.label), option.value === draft && icon(Wo, 18, { 'aria-hidden': true })))),
+        el(PickerActions, { onCancel: cancel, onConfirm: confirm, disabled: !options.some(option => option.value === draft && !option.disabled) })));
+  };
+
+  const weekDays = ['一', '二', '三', '四', '五', '六', '日'];
+  function dateValue(year, month, day) {
+    const pad = number => String(number).padStart(2, '0');
+    return year + '-' + pad(month + 1) + '-' + pad(day);
+  }
+  window.HYMobileDate = function MobileDate({ title, value, onValueChange }) {
+    const [draft, setDraft] = useState(null);
+    const [monthView, setMonthView] = useState(null);
+    const now = new Date();
+    const today = dateValue(now.getFullYear(), now.getMonth(), now.getDate());
+    const cancel = () => setDraft(null);
+    const open = () => {
+      const [year, month] = (value || today).split('-').map(Number);
+      setMonthView(new Date(year, month - 1, 1));
+      setDraft(value || today);
+    };
+    const trigger = el(PickerTrigger, { title, display: value || '请选择日期', expanded: draft !== null, onClick: open });
+    if (draft === null || !monthView) return trigger;
+
+    const year = monthView.getFullYear(), month = monthView.getMonth();
+    const leading = (monthView.getDay() + 6) % 7;
+    const days = new Date(year, month + 1, 0).getDate();
+    const monthTitle = year + ' 年 ' + (month + 1) + ' 月';
+    const step = direction => setMonthView(new Date(year, month + direction, 1));
+    return el(M.Fragment, null, trigger,
+      el(Dl, { title, className: 'hy-picker-sheet', onClose: cancel },
+        el('div', { className: 'hy-calendar-toolbar' },
+          el('button', { type: 'button', onClick: () => step(-1), 'aria-label': '上个月' }, icon(n9, 19)),
+          el('strong', { role: 'status' }, monthTitle),
+          el('button', { type: 'button', onClick: () => step(1), 'aria-label': '下个月' }, icon(En, 19))),
+        el('div', { className: 'hy-calendar-grid', role: 'group', 'aria-label': monthTitle },
+          weekDays.map(day => el('span', { key: day, className: 'hy-calendar-week', 'aria-hidden': true }, day)),
+          Array.from({ length: leading }, (_, index) => el('span', { key: 'blank' + index, 'aria-hidden': true })),
+          Array.from({ length: days }, (_, index) => {
+            const day = index + 1;
+            const date = dateValue(year, month, day);
+            return el('button', {
+              key: date, type: 'button', className: 'hy-calendar-day', 'aria-label': date,
+              'aria-current': date === today ? 'date' : undefined, 'aria-pressed': date === draft, onClick: () => setDraft(date)
+            }, day);
+          })),
+        el(PickerActions, { onCancel: cancel, onConfirm: () => { if (draft !== value) onValueChange(draft); cancel(); } })));
+  };
+
+

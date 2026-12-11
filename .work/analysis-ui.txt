@@ -1,0 +1,52 @@
+  function AnalysisBar({ name, value, rate, rateLabel, index, symbol, onOpen }) {
+    const label = rateLabel + ' ' + rate + '%';
+    return el('button', { className: 'hy-analysis-row', onClick: onOpen, 'aria-label': name + '，' + value + '，' + label + '，查看详情' },
+      symbol ? el('span', { className: 'hy-row-icon' }, icon(symbol, 17)) :
+        el('span', { className: 'rank-index' }, index + 1),
+      el('span', { className: 'hy-row-data' },
+        el('span', { className: 'hy-row-caption' }, el('b', null, name), el('strong', null, value)),
+        el('span', { className: 'hy-row-meter' },
+          el('span', { className: 'mobile-progress', role: 'meter', 'aria-label': name + rateLabel, 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-valuenow': rate },
+            el('i', { style: { width: rate + '%', backgroundColor: yn[index % yn.length] } })),
+          el('small', null, rate + '%')))));
+  }
+  Hae = function IntelligentAnalysis() {
+    const [period, setPeriod] = useState('今日');
+    const [detail, setDetail] = useState(null);
+    const navigate = useNavigate();
+    const vehicleReport = la.find(report => report.title === '车辆分析');
+    const metrics = [
+      { name: '累计游客', value: { 今日: '28,642', 本周: '16.8万', 本月: '59.6万' }[period], icon: 'visitors', note: '同比 +12.6%', route: '/mobile/flow' },
+      { name: '车辆总数', value: '6,420', icon: 'vehicles', note: '同比 +8.3%', route: '/mobile/reports/' + vehicleReport.seq },
+      { name: '设备在线', value: '116', suffix: '/120', icon: 'devices', note: '在线率 96.7%', route: '/mobile/video' },
+      { name: '预警事件', value: '3', icon: 'alerts', note: '2 条待处理', route: '/mobile/flow' }
+    ];
+    const flows = [['花海果乡', 8960, 80], ['汉源湖', 6250, 63], ['月亮湾·金钟山', 4380, 48], ['大渡河峡谷', 3620, 36]];
+    const devices = [['视频监控', '82 / 85', 96, ij], ['客流设备', '18 / 18', 100, Go], ['停车设备', '16 / 17', 94, mL]];
+    return el(Vn, { title: '综合分析' },
+      el('section', { className: 'hy-analysis-intro', 'aria-labelledby': 'analysis-title' },
+        el('span', { className: 'hy-sync-state' }, el('i'), '10:30 更新'),
+        el('h2', { id: 'analysis-title' }, '全域综合数据'),
+        el(Gs, { items: Object.keys(AM), value: period, onChange: setPeriod, label: '分析周期' })),
+      el('div', { className: 'hy-intelligence-stats' }, metrics.map(metric =>
+        el('button', { key: metric.icon, className: 'hy-stat-card ' + metric.icon,
+          'aria-label': metric.name + ' ' + metric.value + (metric.suffix || '') + '，' + metric.note + '，查看详情', onClick: () => navigate(metric.route) },
+          el('span', { className: 'hy-stat-name' }, metric.name),
+          el('img', { src: 'images/icons/stat-' + metric.icon + '.webp', alt: '', draggable: false, width: 68, height: 68 }),
+          el('strong', null, el(AnimatedMetric, { value: metric.value }), metric.suffix && el('em', null, metric.suffix)),
+          el('small', { className: 'hy-stat-note' }, el('i'), metric.note)))),
+      el(jt, { title: '客流变化趋势', action: el('span', { className: 'mobile-section-note' }, '单位：人次') }, el(im, { data: AM[period] })),
+      el(jt, { title: '重点景区当前客流', action: el('span', { className: 'mobile-section-note' }, '在园人数 / 承载率') },
+        el('div', { className: 'hy-analysis-bars' }, flows.map(([name, number, rate], index) =>
+          el(AnalysisBar, { key: name, name, value: number.toLocaleString('zh-CN') + ' 人', rate, rateLabel: '承载率', index,
+            onOpen: () => setDetail({ title: name + '客流概况', pairs: [['当前在园', number.toLocaleString('zh-CN') + ' 人'], ['实时承载率', rate + '%'], ['统计口径', '当前在园游客']] }) })))),
+      el(jt, { title: '设备运行情况', action: el('span', { className: 'mobile-section-note' }, '在线 / 总数 · 在线率') },
+        el('div', { className: 'hy-analysis-bars' }, devices.map(([name, count, rate, symbol], index) =>
+          el(AnalysisBar, { key: name, name, value: count, rate, rateLabel: '在线率', index, symbol,
+            onOpen: () => setDetail({ title: name + '运行概况', pairs: [['在线 / 总数', count], ['设备在线率', rate + '%']], video: index === 0 }) })))),
+      el('p', { className: 'mobile-data-note' }, '统计口径与业务数据沿用原型 · 演示数据'),
+      detail && el(Dl, { title: detail.title, onClose: () => setDetail(null) },
+        el('div', { className: 'mobile-detail-pairs' }, detail.pairs.map(([label, value]) =>
+          el('div', { key: label }, el('span', null, label), el('b', null, value)))),
+        el('button', { className: 'mobile-primary-button', onClick: () => { setDetail(null); if (detail.video) navigate('/mobile/video'); } }, detail.video ? '查看视频监控' : '知道了')));
+  };

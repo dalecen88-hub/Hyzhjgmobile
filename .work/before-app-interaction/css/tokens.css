@@ -1,0 +1,21 @@
+/* 全站共享的颜色、材质、尺度与交互动效。 */
+:root {
+  color-scheme: light;
+  --hy-blue: #294fcf;
+  --hy-deep: #122980;
+  --hy-ink: #172844;
+  --hy-body: #40516c;
+  --hy-muted: #62738d;
+  --hy-bg: #f3f5f9;
+  --hy-surface: #fff;
+  --hy-soft: #edf2fa;
+  --hy-line: #e0e6ef;
+  --hy-radius: 18px;
+  --hy-control: 11px;
+  --hy-shadow: 0 2px 6px rgba(25, 45, 79, .035);
+  --hy-ease: cubic-bezier(.2,.75,.25,1);
+  --hy-art: url('../images/brand-fold.webp');
+  --hy-feature: linear-gradient(90deg, #1526813b 5%, #0c216614 75%), var(--hy-art) center 56% / cover no-repeat, var(--hy-deep);
+  --hy-green: #087c70;
+  --hy-orange: #a55216;
+}

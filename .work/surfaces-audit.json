@@ -1,0 +1,330 @@
+{
+  "/mobile/login": [
+    "hy-login-hero parent=mobile-login hy-page-enter on=mobile-login hy-page-enter edge=0px|0px shadow=none bg=rgb(237, 243, 251) width=390",
+    "mobile-login-form hy-login-panel parent=mobile-login hy-page-enter on=mobile-login hy-page-enter edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=365",
+    "hy-login-input parent=hy-login-field on=mobile-login-form hy-login-panel edge=1px|1px shadow=none bg=rgb(255, 255, 255) width=328",
+    "mobile-primary-button parent=mobile-login-form hy-login-panel on=mobile-login-form hy-login-panel edge=0px|0px shadow=none bg=rgb(23, 113, 245) width=328"
+  ],
+  "/mobile/home": [
+    "hy-home-top parent=MAIN on=mobile-page edge=0px|0px shadow=none bg=rgb(23, 113, 245) width=390",
+    "mobile-home-metrics parent=mobile-home-hero on=hy-home-top edge=1px|1px shadow=none bg=rgba(255, 255, 255, 0.07) width=356",
+    "mobile-alert-card parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=none bg=rgb(255, 247, 237) width=358",
+    "mobile-section parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "mobile-collect-entry mobile-report-entry parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=none bg=rgb(234, 240, 255) width=358"
+  ],
+  "/mobile/analysis": [
+    "hy-analysis-intro parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(23, 113, 245) width=358",
+    "mobile-segmented hy-segmented parent=hy-analysis-intro on=hy-analysis-intro edge=1px|1px shadow=none bg=rgba(255, 255, 255, 0.125) width=210",
+    "hy-stat-card visitors parent=hy-intelligence-stats on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "hy-stat-card vehicles parent=hy-intelligence-stats on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "hy-stat-card devices parent=hy-intelligence-stats on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "hy-stat-card alerts parent=hy-intelligence-stats on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "mobile-section parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358"
+  ],
+  "/mobile/map": [
+    "mobile-search parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "BUTTON parent=mobile-map-filters on=mobile-page edge=0px|0px shadow=yes bg=rgb(255, 255, 255) width=86",
+    "mobile-map-canvas show-all parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgba(0, 0, 0, 0) width=358",
+    "mobile-section parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358"
+  ],
+  "/mobile/video": [
+    "mobile-video-stage hy-video-stage parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(23, 113, 245) width=358",
+    "mobile-section parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "open parent=mobile-video-areas hy-video-areas on=mobile-section edge=1px|1px shadow=yes bg=rgba(0, 0, 0, 0) width=324",
+    "active parent=mobile-camera-list on=open edge=1px|1px shadow=yes bg=rgba(0, 0, 0, 0) width=298",
+    "BUTTON parent=mobile-camera-list on=open edge=1px|1px shadow=none bg=rgb(255, 255, 255) width=298",
+    "ARTICLE parent=mobile-video-areas hy-video-areas on=mobile-section edge=1px|1px shadow=yes bg=rgb(250, 252, 255) width=324",
+    "BUTTON parent=mobile-camera-list on=ARTICLE edge=1px|1px shadow=none bg=rgb(255, 255, 255) width=298",
+    " is-offline parent=mobile-camera-list on=ARTICLE edge=1px|1px shadow=none bg=rgb(255, 255, 255) width=298"
+  ],
+  "/mobile/publish": [
+    "mobile-segmented hy-segmented parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=none bg=rgb(233, 237, 244) width=358",
+    "BUTTON parent=mobile-notice-list on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358"
+  ],
+  "publish-form": [
+    "mobile-segmented hy-segmented parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=none bg=rgb(233, 237, 244) width=358",
+    "mobile-form parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "INPUT parent=LABEL on=mobile-form edge=1px|1px shadow=none bg=rgb(248, 250, 255) width=322",
+    "hy-picker-trigger parent=LABEL on=mobile-form edge=0px|0px shadow=none bg=rgb(248, 250, 252) width=322",
+    "mobile-editor-toolbar parent=mobile-editor-label on=mobile-form edge=0px|0px shadow=none bg=rgb(237, 243, 249) width=144",
+    "TEXTAREA parent=mobile-editor-field on=mobile-form edge=1px|1px shadow=none bg=rgb(248, 250, 255) width=322",
+    "LABEL parent=mobile-upload-grid on=mobile-form edge=1px|1px shadow=none bg=rgb(249, 251, 255) width=157",
+    "mobile-primary-button parent=mobile-form on=mobile-form edge=0px|0px shadow=yes bg=rgb(23, 113, 245) width=322"
+  ],
+  "/mobile/flow": [
+    "mobile-select-field parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "mobile-flow-hero danger parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(23, 113, 245) width=358",
+    "threshold-warning parent=mobile-flow-thresholds on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 244, 243) width=174",
+    "DIV parent=mobile-flow-thresholds on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "mobile-warning-banner parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=none bg=rgb(255, 246, 233) width=358",
+    "mobile-inline-stats parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "mobile-section parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358"
+  ],
+  "/mobile/tickets": [
+    "mobile-segmented hy-segmented parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=none bg=rgb(233, 237, 244) width=358",
+    "mobile-ticket-summary parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(23, 113, 245) width=358",
+    "mobile-section parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358"
+  ],
+  "/mobile/complaints": [
+    "mobile-complaint-stats parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(23, 113, 245) width=358",
+    "mobile-section parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "mobile-complaint-source-card blue parent=mobile-complaint-source-grid on=mobile-section edge=0px|0px shadow=none bg=rgba(0, 0, 0, 0) width=157",
+    "mobile-complaint-source-card orange parent=mobile-complaint-source-grid on=mobile-section edge=0px|0px shadow=none bg=rgba(0, 0, 0, 0) width=157",
+    "mobile-complaint-source-card green parent=mobile-complaint-source-grid on=mobile-section edge=0px|0px shadow=none bg=rgba(0, 0, 0, 0) width=157",
+    "mobile-complaint-source-card purple parent=mobile-complaint-source-grid on=mobile-section edge=0px|0px shadow=none bg=rgba(0, 0, 0, 0) width=157",
+    "BUTTON parent=mobile-complaint-list on=mobile-section edge=1px|1px shadow=none bg=rgb(251, 252, 255) width=324"
+  ],
+  "/mobile/sentiment": [
+    "mobile-sentiment-summary parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(23, 113, 245) width=358",
+    "mobile-section parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "SPAN parent=mobile-hot-areas on=mobile-section edge=0px|0px shadow=none bg=rgb(242, 246, 255) width=158",
+    "SPAN parent=mobile-hot-words on=mobile-section edge=0px|0px shadow=none bg=rgb(237, 240, 248) width=104"
+  ],
+  "/mobile/collect": [
+    "mobile-segmented hy-segmented parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=none bg=rgb(233, 237, 244) width=358",
+    "mobile-collection-scope parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=none bg=rgb(234, 240, 255) width=358",
+    "mobile-form parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "hy-picker-trigger parent=LABEL on=mobile-form edge=0px|0px shadow=none bg=rgb(248, 250, 252) width=156",
+    "hy-picker-trigger parent=LABEL on=mobile-form edge=0px|0px shadow=none bg=rgb(248, 250, 252) width=322",
+    "INPUT parent=LABEL on=mobile-form edge=1px|1px shadow=none bg=rgb(248, 250, 255) width=322",
+    "INPUT parent=LABEL on=mobile-form edge=1px|1px shadow=none bg=rgb(248, 250, 255) width=156",
+    "mobile-primary-button parent=mobile-form on=mobile-form edge=0px|0px shadow=yes bg=rgb(23, 113, 245) width=322"
+  ],
+  "collect-records": [
+    "mobile-segmented hy-segmented parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=none bg=rgb(233, 237, 244) width=358",
+    "mobile-list-filters collection-record-filters parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=none bg=rgb(243, 247, 252) width=358",
+    "BUTTON parent=mobile-collection-records on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358"
+  ],
+  "/mobile/profile": [
+    "mobile-profile-card parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(23, 113, 245) width=358",
+    "mobile-profile-stats parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "mobile-settings-list parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "mobile-logout-button parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=none bg=rgb(255, 255, 255) width=358"
+  ],
+  "/mobile/reports": [
+    "mobile-report-hero parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(23, 113, 245) width=358",
+    "mobile-report-filter parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "LABEL parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(255, 255, 255) width=334",
+    "mobile-segmented hy-segmented parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(233, 237, 244) width=334",
+    "mobile-search parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "BUTTON parent=mobile-report-groups on=mobile-page edge=1px|1px shadow=none bg=rgb(255, 255, 255) width=124",
+    "mobile-report-card parent=mobile-report-list on=mobile-page edge=0px|0px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "FOOTER parent=mobile-report-card on=mobile-report-card edge=1px|0px shadow=none bg=rgba(0, 0, 0, 0) width=326"
+  ],
+  "/mobile/reports/50": [
+    "mobile-report-detail-intro parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(23, 113, 245) width=358",
+    "mobile-report-filter parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "LABEL parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(255, 255, 255) width=334",
+    "mobile-segmented hy-segmented parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(233, 237, 244) width=334",
+    "color-0 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-1 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-2 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-3 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "mobile-section parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "mobile-report-source parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=none bg=rgb(233, 238, 246) width=358"
+  ],
+  "/mobile/reports/51": [
+    "mobile-report-detail-intro parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(23, 113, 245) width=358",
+    "mobile-report-filter parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "LABEL parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(255, 255, 255) width=334",
+    "mobile-segmented hy-segmented parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(233, 237, 244) width=334",
+    "color-0 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-1 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-2 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-3 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "mobile-section parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "mobile-report-source parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=none bg=rgb(233, 238, 246) width=358"
+  ],
+  "/mobile/reports/52": [
+    "mobile-report-detail-intro parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(23, 113, 245) width=358",
+    "mobile-report-filter parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "LABEL parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(255, 255, 255) width=334",
+    "mobile-segmented hy-segmented parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(233, 237, 244) width=334",
+    "color-0 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-1 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-2 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-3 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "mobile-section parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "mobile-report-source parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=none bg=rgb(233, 238, 246) width=358"
+  ],
+  "/mobile/reports/53": [
+    "mobile-report-detail-intro parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(23, 113, 245) width=358",
+    "mobile-report-filter parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "LABEL parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(255, 255, 255) width=334",
+    "mobile-segmented hy-segmented parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(233, 237, 244) width=334",
+    "color-0 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-1 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-2 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-3 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "mobile-section parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "mobile-report-source parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=none bg=rgb(233, 238, 246) width=358"
+  ],
+  "/mobile/reports/54": [
+    "mobile-report-detail-intro parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(23, 113, 245) width=358",
+    "mobile-report-filter parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "LABEL parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(255, 255, 255) width=334",
+    "mobile-segmented hy-segmented parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(233, 237, 244) width=334",
+    "color-0 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-1 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-2 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-3 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "mobile-section parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "mobile-report-source parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=none bg=rgb(233, 238, 246) width=358"
+  ],
+  "/mobile/reports/55": [
+    "mobile-report-detail-intro parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(23, 113, 245) width=358",
+    "mobile-report-filter parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "LABEL parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(255, 255, 255) width=334",
+    "mobile-segmented hy-segmented parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(233, 237, 244) width=334",
+    "color-0 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-1 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-2 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-3 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "mobile-section parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "mobile-report-source parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=none bg=rgb(233, 238, 246) width=358"
+  ],
+  "/mobile/reports/56": [
+    "mobile-report-detail-intro parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(23, 113, 245) width=358",
+    "mobile-report-filter parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "LABEL parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(255, 255, 255) width=334",
+    "mobile-segmented hy-segmented parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(233, 237, 244) width=334",
+    "color-0 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-1 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-2 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-3 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "mobile-section parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "mobile-report-source parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=none bg=rgb(233, 238, 246) width=358"
+  ],
+  "/mobile/reports/57": [
+    "mobile-report-detail-intro parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(23, 113, 245) width=358",
+    "mobile-report-filter parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "LABEL parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(255, 255, 255) width=334",
+    "mobile-segmented hy-segmented parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(233, 237, 244) width=334",
+    "color-0 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-1 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-2 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-3 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "mobile-section parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "mobile-report-source parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=none bg=rgb(233, 238, 246) width=358"
+  ],
+  "/mobile/reports/58": [
+    "mobile-report-detail-intro parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(23, 113, 245) width=358",
+    "mobile-report-filter parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "LABEL parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(255, 255, 255) width=334",
+    "mobile-segmented hy-segmented parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(233, 237, 244) width=334",
+    "color-0 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-1 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-2 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-3 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "mobile-section parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "mobile-report-source parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=none bg=rgb(233, 238, 246) width=358"
+  ],
+  "/mobile/reports/59": [
+    "mobile-report-detail-intro parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(23, 113, 245) width=358",
+    "mobile-report-filter parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "LABEL parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(255, 255, 255) width=334",
+    "mobile-segmented hy-segmented parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(233, 237, 244) width=334",
+    "color-0 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-1 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-2 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-3 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "mobile-section parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "mobile-report-source parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=none bg=rgb(233, 238, 246) width=358"
+  ],
+  "/mobile/reports/60": [
+    "mobile-report-detail-intro parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(23, 113, 245) width=358",
+    "mobile-report-filter parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "LABEL parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(255, 255, 255) width=334",
+    "mobile-segmented hy-segmented parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(233, 237, 244) width=334",
+    "color-0 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-1 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-2 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-3 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "mobile-section parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "mobile-report-source parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=none bg=rgb(233, 238, 246) width=358"
+  ],
+  "/mobile/reports/61": [
+    "mobile-report-detail-intro parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(23, 113, 245) width=358",
+    "mobile-report-filter parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "LABEL parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(255, 255, 255) width=334",
+    "mobile-segmented hy-segmented parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(233, 237, 244) width=334",
+    "color-0 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-1 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-2 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-3 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "mobile-section parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "mobile-report-source parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=none bg=rgb(233, 238, 246) width=358"
+  ],
+  "/mobile/reports/62": [
+    "mobile-report-detail-intro parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(23, 113, 245) width=358",
+    "mobile-report-filter parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "LABEL parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(255, 255, 255) width=334",
+    "mobile-segmented hy-segmented parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(233, 237, 244) width=334",
+    "color-0 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-1 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-2 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-3 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "mobile-section parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "mobile-report-source parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=none bg=rgb(233, 238, 246) width=358"
+  ],
+  "/mobile/reports/63": [
+    "mobile-report-detail-intro parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(23, 113, 245) width=358",
+    "mobile-report-filter parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "LABEL parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(255, 255, 255) width=334",
+    "mobile-segmented hy-segmented parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(233, 237, 244) width=334",
+    "color-0 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-1 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-2 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-3 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "mobile-section parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "mobile-report-source parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=none bg=rgb(233, 238, 246) width=358"
+  ],
+  "/mobile/reports/64": [
+    "mobile-report-detail-intro parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(23, 113, 245) width=358",
+    "mobile-report-filter parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "LABEL parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(255, 255, 255) width=334",
+    "mobile-segmented hy-segmented parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(233, 237, 244) width=334",
+    "color-0 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-1 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-2 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-3 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "mobile-section parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "mobile-report-source parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=none bg=rgb(233, 238, 246) width=358"
+  ],
+  "/mobile/reports/65": [
+    "mobile-report-detail-intro parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(23, 113, 245) width=358",
+    "mobile-report-filter parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "LABEL parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(255, 255, 255) width=334",
+    "mobile-segmented hy-segmented parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(233, 237, 244) width=334",
+    "color-0 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-1 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-2 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-3 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "mobile-section parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "mobile-report-source parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=none bg=rgb(233, 238, 246) width=358"
+  ],
+  "/mobile/reports/66": [
+    "mobile-report-detail-intro parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(23, 113, 245) width=358",
+    "mobile-report-filter parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "LABEL parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(255, 255, 255) width=334",
+    "mobile-segmented hy-segmented parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(233, 237, 244) width=334",
+    "color-0 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-1 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-2 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-3 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "mobile-section parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "mobile-report-source parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=none bg=rgb(233, 238, 246) width=358"
+  ],
+  "/mobile/reports/67": [
+    "mobile-report-detail-intro parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(23, 113, 245) width=358",
+    "mobile-report-filter parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "LABEL parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(255, 255, 255) width=334",
+    "mobile-segmented hy-segmented parent=mobile-report-filter on=mobile-report-filter edge=1px|1px shadow=none bg=rgb(233, 237, 244) width=334",
+    "color-0 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-1 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-2 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "color-3 parent=mobile-report-metrics on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=174",
+    "mobile-section parent=mobile-content hy-page-enter on=mobile-page edge=1px|1px shadow=yes bg=rgb(255, 255, 255) width=358",
+    "mobile-report-source parent=mobile-content hy-page-enter on=mobile-page edge=0px|0px shadow=none bg=rgb(233, 238, 246) width=358"
+  ]
+}

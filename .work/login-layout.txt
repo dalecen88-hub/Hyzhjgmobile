@@ -1,0 +1,31 @@
+    function fillDemo() {
+      setAccount('hyAdmin');
+      setPassword('123456');
+      setError('');
+    }
+    return el('main', { className: 'mobile-login hy-page-enter' },
+      el('header', { className: 'hy-login-hero' },
+        el('div', { className: 'hy-login-brand' },
+          el('span', { className: 'hy-brand-mark' }, el(BrandMark)), el('span', null, '汉源文旅综合监管')),
+        el('div', { className: 'hy-login-heading' },
+          el('h1', null, '欢迎登录'), el('p', null, '安全登录，保护您的账号安全'))),
+      el('form', { className: 'mobile-login-form hy-login-panel', onSubmit: submit, 'aria-label': '账号登录' },
+        el('div', { className: 'hy-login-field' },
+          el('label', { htmlFor: 'hy-account' }, '登录账号'),
+          el('div', { className: 'hy-login-input' }, icon(ef, 19),
+            el('input', { id: 'hy-account', name: 'username', value: account, onChange: e => { setAccount(e.target.value); setError(''); },
+              placeholder: '请输入账号', autoComplete: 'username', autoCapitalize: 'none', spellCheck: false }))),
+        el('div', { className: 'hy-login-field' },
+          el('label', { htmlFor: 'hy-password' }, '登录密码'),
+          el('div', { className: 'hy-login-input' }, icon(n8, 19),
+            el('input', { id: 'hy-password', name: 'password', type: visible ? 'text' : 'password', value: password,
+              onChange: e => { setPassword(e.target.value); setError(''); }, placeholder: '请输入密码', autoComplete: 'current-password',
+              'aria-invalid': !!error, 'aria-describedby': error ? 'hy-login-error' : undefined }),
+            el('button', { type: 'button', onClick: () => setVisible(!visible), 'aria-label': visible ? '隐藏密码' : '显示密码', 'aria-pressed': visible }, icon(visible ? G9 : e8, 18)))),
+        error && el('div', { id: 'hy-login-error', className: 'mobile-form-error', role: 'alert' }, icon(Ot, 14), error),
+        el('button', { className: 'mobile-primary-button', type: 'submit' }, '登录'),
+        el('div', { className: 'hy-secure-note' }, icon(yx, 14), '统一身份认证 · 安全访问'),
+        el('footer', { className: 'hy-login-footer' },
+          el('button', { type: 'button', onClick: fillDemo }, '填入演示账号'),
+          el('p', null, '汉源县文化体育和旅游局'), el('p', null, '文旅综合监管 · 移动演示版'))));
+  };

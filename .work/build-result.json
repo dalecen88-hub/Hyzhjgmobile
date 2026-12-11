@@ -1,0 +1,19 @@
+{
+  "assets": 3,
+  "scriptBytes": 976570,
+  "sourceMobileRoutes": [
+    "/mobile/login",
+    "/mobile/home",
+    "/mobile/analysis",
+    "/mobile/collect",
+    "/mobile/profile",
+    "/mobile/map",
+    "/mobile/video",
+    "/mobile/publish",
+    "/mobile/flow",
+    "/mobile/tickets",
+    "/mobile/complaints",
+    "/mobile/sentiment",
+    "/mobile/reports"
+  ]
+}

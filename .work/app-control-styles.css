@@ -1,0 +1,54 @@
+/* 底部选择面板：表单、报表、景区选择与日历。 */
+.hy-picker-trigger {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  width: 100%; min-width: 0; min-height: 46px; padding: 0 11px; text-align: left;
+  border: 1px solid var(--hy-line); border-radius: var(--hy-control); background: #f8fafc; color: var(--hy-ink); font-size: 14px;
+}
+.hy-picker-trigger svg { color: var(--hy-blue); }
+.hy-picker-value { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mobile-select-field .hy-picker-trigger, .mobile-report-filter .hy-picker-trigger {
+  flex: 1 1 auto; min-height: 44px; padding: 0; background: transparent; border: 0;
+}
+.mobile-report-filter .hy-picker-trigger { width: auto; font-size: 13px; }
+.mobile-report-filter > label { color: var(--hy-blue); flex: 0 0 auto; }
+.mobile-sheet.hy-picker-sheet { display: flex; flex-direction: column; max-height: 88dvh; }
+.hy-picker-sheet > header {
+  flex: 0 0 auto; display: grid; grid-template-columns: 1fr minmax(0,7fr) 1fr; min-height: 51px;
+}
+.hy-picker-sheet > header h2 { grid-column: 2; text-align: center; }
+.hy-picker-sheet > header button { grid-column: 3; justify-self: end; }
+.hy-picker-sheet .mobile-sheet-body { min-height: 0; padding: 0; display: flex; flex-direction: column; overflow: hidden; }
+.hy-picker-options { min-height: 0; overflow: auto; padding: 5px 18px; overscroll-behavior: contain; }
+.hy-picker-option {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; text-align: left;
+  width: 100%; min-height: 47px; padding: 10px 9px; border-radius: 8px; background: transparent; color: var(--hy-ink); font-size: 14px;
+}
+.hy-picker-option + .hy-picker-option { border-top: 1px solid #f0f2f6; }
+.hy-picker-option[aria-pressed='true'] { background: #edf5ff; color: var(--hy-blue); font-weight: 700; }
+.hy-picker-actions {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 12px 18px 16px;
+  flex: 0 0 auto; border-top: 1px solid var(--hy-line); background: #fff;
+}
+.hy-picker-actions button { min-height: 44px; }
+.hy-picker-actions button:disabled { opacity: .45; }
+.hy-calendar-toolbar {
+  display: grid; grid-template-columns: 44px minmax(0,1fr) 44px; align-items: center; text-align: center; padding: 4px 18px 0;
+}
+.hy-calendar-toolbar button { display: grid; place-items: center; width: 44px; height: 44px; background: transparent; color: var(--hy-blue); }
+.hy-calendar-grid { display: grid; grid-template-columns: repeat(7,minmax(0,1fr)); align-items: center; gap: 3px; min-height: 0; overflow: auto; text-align: center; padding: 0 18px 10px; }
+.hy-calendar-week { font-size: 12px; color: var(--hy-muted); }
+.hy-calendar-day { background: transparent; min-height: 36px; border-radius: 8px; color: var(--hy-ink); font-variant-numeric: tabular-nums; }
+.hy-calendar-day[aria-current='date'] { color: var(--hy-blue); box-shadow: inset 0 0 0 1px #b5d2fb; }
+.hy-calendar-day[aria-pressed='true'] { background: var(--hy-blue); color: #fff; box-shadow: none; }
+@media (max-width:365px) {
+  .mobile-header { padding-inline: 10px; }
+  .mobile-header h1 { font-size: 16px; }
+  .mobile-header-badge { padding-inline: 6px; font-size: 9px; }
+  .mobile-business-types button { font-size: 10px; }
+  .hy-picker-trigger { padding-inline: 9px; font-size: 13px; }
+  .mobile-report-filter .hy-picker-trigger { font-size: 12px; }
+}
+@media (max-height:420px) {
+  .hy-calendar-grid { overflow: auto; }
+}
+

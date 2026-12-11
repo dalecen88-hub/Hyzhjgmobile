@@ -1,0 +1,14 @@
+  const MobileBackContext = M.createContext(null);
+  Vn = function MobilePage({ title, children, action, backTo }) {
+    const goBack = M.useContext(MobileBackContext);
+    const { pathname } = useLocation();
+    const isHome = pathname === '/mobile/home';
+    return el('div', { className: 'mobile-page', 'data-page': pathname },
+      el('header', { className: 'mobile-header', 'data-root': isHome || undefined },
+        isHome
+          ? el('span', { className: 'hy-brand-mark' }, el(BrandMark))
+          : el('button', { className: 'mobile-back', type: 'button', onClick: () => goBack(backTo), 'aria-label': '返回上一页' }, icon(n9, 22)),
+        el('h1', null, title), el('div', { className: 'mobile-header-action' }, action)),
+      el('main', { className: 'mobile-content hy-page-enter', key: pathname }, children), el(qae));
+  };
+
